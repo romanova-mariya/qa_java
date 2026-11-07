@@ -28,15 +28,10 @@ class CatTest {
     }
 
     @Test
-    public void getFoodCallsEatMeat() {
+    public void getFoodCallsEatMeat() throws Exception {
         Cat cat = new Cat(feline);
-        try {
-            cat.getFood();
-            Mockito.verify(feline).eatMeat();
-        } catch(Exception exception) {
-            System.out.println("Ошибка в вызове метода eatMeat");
-        }
-
+        cat.getFood();
+        Mockito.verify(feline).eatMeat();
     }
 
 }
